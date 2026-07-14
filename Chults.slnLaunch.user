@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "Chults.UI\\Chults.UI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Chults.API\\Chults.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Chults.API/Chults.API.csproj" />
+  <Project Path="Chults.Blazor/Chults.Blazor.csproj" />
+  <Project Path="Chults.Domain/Chults.Domain.csproj" />
+  <Project Path="Chults.UI/Chults.UI.csproj" />
+</Solution>
